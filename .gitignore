@@ -1,0 +1,27 @@
+# ─── AMBIENTE VIRTUAL ────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── DADOS GERADOS ───────────────────────────────────────────
+*.parquet
+*.csv
+data/
+
+# ─── PYTHON ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# ─── SISTEMA ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDEs ────────────────────────────────────────────────────
+.vscode/
+.idea/
